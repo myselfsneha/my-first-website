@@ -1,92 +1,117 @@
+# ✦ sneha.exe — my little corner of the internet
 
 <div align="center">
 
-# ✿ sneha.exe — my little corner of the internet
+### curious by default. building as i go. ♡
 
-### a tiny website, a little chaos, and a whole lot of me. ♡
+A personal website, a little bit of code, and a whole lot of personality.
 
-*Welcome to my very own corner of the World Wide Web.*
-
-[![Made with HTML](https://img.shields.io/badge/HTML5-made%20with%20love-e76f91?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS3-scrapbook%20magic-8060b7?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-a%20little%20motion-f5d778?style=flat-square&logo=javascript&logoColor=29231f)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-Structure-e76f91?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-Style-9b8ac4?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-Interaction-e5d47b?style=flat-square&logo=javascript&logoColor=29231f)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 </div>
 
 ---
 
-## 💌 wait, what is this?
+## 💌 what is sneha.exe?
 
-This is **my first website**, a small personal corner of the internet where I get to introduce myself and share some of the things I like.
+**sneha.exe** is my personal corner of the internet — a small portfolio that brings together my personality, interests, learning journey, and projects.
 
-Think scrapbook pages, little notes, favourite things, and a hint of that old-school internet feeling.
+I'm an M.Sc. Computer Science student exploring software development, AI/ML, and everything in between.
 
-Nothing too serious. Just a website that feels like *mine*.
+This website is an attempt to make a personal portfolio feel less like a template and more like *me*.
+
+Think dark interfaces, playful details, a little chaos, and code that brings everything together.
 
 ## ✨ what's inside?
 
-| Little corner | What's there |
+| Section | What's there |
 | --- | --- |
-| 🌷 **A little about me** | An introduction and a few fun details |
-| 💃🏻 **My hobbies** | Dancing, singing, reading books, and photography |
-| 📚 **My favourites** | *Before We Say Goodbye*, Taylor Swift, and *To All the Boys I've Loved Before* |
-| ☁️ **Daily routine** | A simple look at an everyday routine |
-| ✎ **Study desk** | Computer Science, Mathematics, and English |
-| 🎨 **Scrapbook aesthetic** | Paper textures, playful colours, stickers, and tilted cards |
+| 👋 **About me** | A little introduction and my journey so far |
+| 🌱 **Currently** | What I'm learning, exploring, and working on |
+| 💻 **Selected projects** | A look at some of my development work |
+| 🧰 **Toolkit** | Technologies and tools I work with |
+| ☁️ **Beyond the screen** | A few interests outside the world of code |
+| 💌 **Contact** | Ways to connect with me |
 
-## 🎨 the little design universe
+## 🎨 the design universe
 
-The website takes inspiration from a digital scrapbook and the playful side of the retro internet.
+The visual direction takes inspiration from developer culture, terminal aesthetics, and modern editorial-style portfolios.
 
-- **Colours:** warm paper, purple, pink, yellow, green, and blue.
-- **Typography:** bold headings, handwritten notes, and a typewriter-style font.
-- **Layout:** layered cards, sticker-like decorations, and little details to explore.
-- **Motion:** subtle scrolling reveals, hover effects, and a moving text strip.
-- **Responsive design:** built to adapt to smaller screens as well as desktop.
+- **Colours:** Deep plum, lavender, muted neutrals, and lime accents.
+- **Typography:** Space Grotesk, DM Sans, and DM Mono.
+- **Layout:** Clean sections, expressive typography, and carefully layered details.
+- **Motion:** Scroll reveals, hover interactions, and an animated text ticker.
+- **Responsive design:** Adaptable layouts for desktop and smaller screens.
 
-The goal wasn't to make another generic personal website. It was to make a little space that feels personal, playful, and slightly chaotic in the best way.
+The idea is simple: build something that feels like a developer portfolio without making it look like every other developer portfolio.
 
-## 🛠️ made with
+## 🛠️ built with
 
 - HTML5
 - CSS3
 - Vanilla JavaScript
 - Google Fonts
 
-No framework, no complicated setup. Just the basics doing their thing.
+No frameworks or complicated setup. Just the fundamentals, used creatively.
+
+## 📂 featured projects
+
+A few projects from my development journey:
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| **EduNexus** | An academic management platform built as a collaborative project | React, Node.js, Express.js, MySQL |
+| **M9Vends** | Website development for a vending solutions brand | React, Vite, Tailwind CSS |
+| **Music Portfolio** | A personal portfolio website for a musician | HTML, CSS, JavaScript |
+| **My First Website** | The little project that started this website journey | HTML, CSS, JavaScript |
 
 ## 📁 project structure
 
 ```text
 my-first-website/
-├── index.html      # The website and its styling
-├── sneha.jpg       # Personal photo used on the page
-└── README.md       # You're reading it!
+├── index.html      # Main website, styling and interactions
+├── sneha.jpg       # Personal photo
+└── README.md       # Project documentation
 ```
 
-## 💻 want to run it locally?
+## 🚀 run it locally
 
-It's pretty simple.
+Want to explore the website on your own machine?
 
-1. Clone or download this repository.
-2. Make sure `index.html` and `sneha.jpg` are in the same folder.
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/myselfsneha/my-first-website.git
+   ```
+
+2. Navigate into the project folder:
+
+   ```bash
+   cd my-first-website
+   ```
+
 3. Open `index.html` in your browser.
 
-And that's it. You're in! 🌻
+Alternatively, open the folder in VS Code and use the Live Server extension.
 
-If you're using VS Code, you can also open the folder there and use Live Server if you have that extension installed.
+That's it. No installation required!
 
-## 🧃 a tiny note about the project
+## 🌻 a little more than code
 
-This repository started as a simple first website and is being refreshed as a more expressive little scrapbook.
+This project began as my first attempt at building a personal website. It has grown from a simple scrapbook-inspired page into a more expressive portfolio.
 
-It's a reminder that you don't need a huge tech stack to make something personal. Sometimes, HTML, CSS, a little JavaScript, and a few ideas are enough to get started.
+It's a small reminder of how much can change when you keep experimenting, learning, and building.
+
+Still learning. Still building. Still figuring things out.
 
 ## ♡ made by
 
-**Sneha**
+**Sneha Singh**
 
-A little website made with curiosity, creativity, and love.
+M.Sc. Computer Science student | Developer | Curious human
 
-</div>
-</div>
+[GitHub](https://github.com/myselfsneha) · [LinkedIn](https://www.linkedin.com/)
+
+*made with curiosity, caffeine, and probably too many tabs open.*
